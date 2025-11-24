@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WAYKI - Carrito</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="dark-page">
+
+  <header class="topbar">
+    <a href="home.html" class="brand text-logo">WAYKI</a>
+
+    <nav class="nav">
+      <a href="home.html">Inicio</a>
+      <a href="products.html">Productos</a>
+      <a href="contact.html">Contacto</a>
+      <a href="cart.html" class="active cart-link">
+        Carrito <span id="cartCount" class="badge">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <section class="container section">
+    <h2>Tu carrito</h2>
+
+    <div id="cartList" class="cart-list"></div>
+
+    <div class="cart-summary">
+      <p>Total:</p>
+      <h3 id="cartTotal">S/ 0.00</h3>
+      <button class="btn btn-primary" id="checkoutBtn">Finalizar compra</button>
+    </div>
+
+    <h2 class="mt">Historial de pedidos</h2>
+    <div id="ordersList" class="orders-list"></div>
+  </section>
+
+  <!-- BOTÓN WHATSAPP SOLO ICONO -->
+  <a href="https://wa.me/51999999999" target="_blank" class="wa-float" aria-label="WhatsApp">
+    <img src="imagen/whatsapp.png" alt="WhatsApp" class="wa-icon">
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+
+

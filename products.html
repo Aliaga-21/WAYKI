@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WAYKI - Productos</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="dark-page">
+
+  <header class="topbar">
+    <a href="home.html" class="brand text-logo">WAYKI</a>
+
+    <nav class="nav">
+      <a href="home.html">Inicio</a>
+      <a href="products.html" class="active">Productos</a>
+      <a href="contact.html">Contacto</a>
+      <a href="cart.html" class="cart-link">
+        Carrito <span id="cartCount" class="badge">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <section class="container section">
+
+    <div class="catalog-toolbar">
+      <input id="searchInput" class="input" type="text" placeholder="Buscar producto...">
+
+      <select id="categoryFilter" class="input">
+        <option value="all">Todas las categorías</option>
+        <option value="cervezas">Cervezas</option>
+        <option value="vinos">Vinos</option>
+        <option value="whisky">Whisky</option>
+        <option value="pisco">Pisco</option>
+        <option value="vodka">Vodka</option>
+        <option value="packs">Packs</option>
+        <option value="mixes">Mixes</option>
+      </select>
+
+      <button class="btn btn-outline" id="toggleAdmin">Administrar productos</button>
+    </div>
+
+    <div class="admin-panel" id="adminPanel">
+      <h3>Agregar producto</h3>
+
+      <form id="adminForm" class="admin-form">
+        <input class="input" name="name" type="text" placeholder="Nombre del producto" required>
+
+        <select class="input" name="category" required>
+          <option value="">Categoría</option>
+          <option value="cervezas">Cervezas</option>
+          <option value="vinos">Vinos</option>
+          <option value="whisky">Whisky</option>
+          <option value="pisco">Pisco</option>
+          <option value="vodka">Vodka</option>
+          <option value="packs">Packs</option>
+          <option value="mixes">Mixes</option>
+        </select>
+
+        <input class="input" name="price" type="number" step="0.10" placeholder="Precio (S/)" required>
+
+        <input class="input" name="img" type="text"
+               placeholder="Ruta local .png (ej: imagen/whisky.png)"
+               required>
+
+        <button class="btn btn-primary" type="submit">Guardar producto</button>
+        <p id="adminMsg" class="form-msg"></p>
+      </form>
+
+      <h3 class="mt">Eliminar producto</h3>
+      <div id="adminList" class="admin-list"></div>
+
+      <h3 class="mt">Papelera de productos</h3>
+      <div id="deletedList" class="admin-list"></div>
+    </div>
+
+    <h2 class="mt">Catálogo</h2>
+    <div id="productsGrid" class="grid"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>WAYKI - Distribuidora de Bebidas</p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN WHATSAPP SOLO ICONO -->
+  <a href="https://wa.me/51999999999" target="_blank" class="wa-float" aria-label="WhatsApp">
+    <img src="imagen/whatsapp.png" alt="WhatsApp" class="wa-icon">
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+
+
